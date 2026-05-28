@@ -142,7 +142,8 @@ endmodule
 ```
 
 # OUTPUT:
-![verilog](https://github.com/user-attachments/assets/16fc3d37-3ee4-449b-8d0f-d6ba8e44cc7d)
+<img width="1916" height="872" alt="image" src="https://github.com/user-attachments/assets/9cdfd8fd-c32a-4bae-911a-9901d178a7d7" />
+
 
 
 
